@@ -5,7 +5,7 @@
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · ashishmishra-thetechlab</sub></p>
 <h1>Ashish Kumar Mishra</h1>
-<h2>Frontend or full-stack engineer</h2>
+<h2>Solution Architect</h2>
 <p>Senior Solutions Architect | Payments &amp; Cards | AI &amp; .NET | Building ManakGPT and open-source developer tools.</p>
 <p><strong>● Building and sharing work in public</strong></p>
 <p><sub>Based in Sharjah</sub></p>
